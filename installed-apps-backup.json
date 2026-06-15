@@ -1,0 +1,204 @@
+{
+	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
+	"CreationDate" : "2026-06-15T07:24:09.487-00:00",
+	"Sources" : 
+	[
+		{
+			"Packages" : 
+			[
+				{
+					"PackageIdentifier" : "7zip.7zip",
+					"Version" : "26.01"
+				},
+				{
+					"PackageIdentifier" : "Audacity.Audacity",
+					"Version" : "3.7.8"
+				},
+				{
+					"PackageIdentifier" : "SublimeHQ.SublimeText.4",
+					"Version" : "Unknown"
+				},
+				{
+					"PackageIdentifier" : "SumatraPDF.SumatraPDF",
+					"Version" : "3.6.1"
+				},
+				{
+					"PackageIdentifier" : "VideoLAN.VLC",
+					"Version" : "3.0.23"
+				},
+				{
+					"PackageIdentifier" : "Ferdium.Ferdium",
+					"Version" : "7.1.2"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.PowerToys",
+					"Version" : "0.100.0"
+				},
+				{
+					"PackageIdentifier" : "Zoom.Zoom",
+					"Version" : "7.0.38856"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2008.x64",
+					"Version" : "9.0.30729.6161"
+				},
+				{
+					"PackageIdentifier" : "Google.GoogleDrive",
+					"Version" : "126.0.5.0"
+				},
+				{
+					"PackageIdentifier" : "BlenderFoundation.Blender",
+					"Version" : "5.1.2"
+				},
+				{
+					"PackageIdentifier" : "SlackTechnologies.Slack",
+					"Version" : "4.48.102"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VisualStudioCode",
+					"Version" : "1.124.2"
+				},
+				{
+					"PackageIdentifier" : "TheDocumentFoundation.LibreOffice",
+					"Version" : "26.2.4.2"
+				},
+				{
+					"PackageIdentifier" : "CNRISTI.MeshLab",
+					"Version" : "2025.07"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.Edge",
+					"Version" : "149.0.4022.69"
+				},
+				{
+					"PackageIdentifier" : "Opera.Opera",
+					"Version" : "132.0.5905.37"
+				},
+				{
+					"PackageIdentifier" : "Valve.Steam",
+					"Version" : "2.10.91.91"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2013.x64",
+					"Version" : "12.0.40664.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.DotNet.DesktopRuntime.10",
+					"Version" : "10.0.9"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2015+.x64",
+					"Version" : "14.51.36247.0"
+				},
+				{
+					"PackageIdentifier" : "Skillbrains.Lightshot",
+					"Version" : "5.5.0.7"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.DotNet.AspNetCore.10",
+					"Version" : "10.0.9"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2008.x86",
+					"Version" : "9.0.30729.6161"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2015+.x86",
+					"Version" : "14.51.36247.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2013.x86",
+					"Version" : "12.0.40664.0"
+				},
+				{
+					"PackageIdentifier" : "Readdle.Spark",
+					"Version" : "3.29.2"
+				},
+				{
+					"PackageIdentifier" : "Notion.Notion",
+					"Version" : "7.21.0"
+				},
+				{
+					"PackageIdentifier" : "Deezer.Deezer",
+					"Version" : "7.1.230"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.OneDrive",
+					"Version" : "26.088.0510.0004"
+				},
+				{
+					"PackageIdentifier" : "Qobuz.Qobuz",
+					"Version" : "8.1.0-b019"
+				},
+				{
+					"PackageIdentifier" : "SkyArc.LANDrop",
+					"Version" : "2.7.2"
+				},
+				{
+					"PackageIdentifier" : "Obsidian.Obsidian",
+					"Version" : "1.12.7"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.Teams",
+					"Version" : "26134.1702.4747.7366"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.AppInstaller",
+					"Version" : "1.28.240.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.DotNet.Native.Runtime",
+					"Version" : "2.2.28604.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.PowerShell",
+					"Version" : "7.6.2.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.SurfaceApp",
+					"Version" : "76.5120.137.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.UI.Xaml.2.8",
+					"Version" : "8.2511.26001.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCLibs.Desktop.14",
+					"Version" : "14.0.33728.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCLibs.14",
+					"Version" : "14.0.33519.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.WindowsAppRuntime.1.6",
+					"Version" : "1.6.9"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.WindowsAppRuntime.1.7",
+					"Version" : "1.7.9"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.WindowsAppRuntime.1.8",
+					"Version" : "> 1.8.8"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.WindowsTerminal",
+					"Version" : "1.24.11321.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.WindowsApp",
+					"Version" : "2.0.1193.0"
+				}
+			],
+			"SourceDetails" : 
+			{
+				"Argument" : "https://cdn.winget.microsoft.com/cache",
+				"Identifier" : "Microsoft.Winget.Source_8wekyb3d8bbwe",
+				"Name" : "winget",
+				"Type" : "Microsoft.PreIndexed.Package"
+			}
+		}
+	],
+	"WinGetVersion" : "1.28.240"
+}
